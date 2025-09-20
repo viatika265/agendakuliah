@@ -1,0 +1,11 @@
+{
+    "jadwal": [],
+    "tugas": [
+        {
+            "matkul": "ASD",
+            "deskripsi": "Membuat program menggunakan linked list",
+            "deadline": "2025-09-26",
+            "status": "Selesai"
+        }
+    ]
+}
